@@ -1,0 +1,24 @@
+{
+ "n": 140,
+ "test": "mean of participant values against 0, two-sided alpha .05 (t approximation to the bootstrap interval)",
+ "power_by_dz": {
+  "0.1": 0.216,
+  "0.15": 0.422,
+  "0.2": 0.652,
+  "0.25": 0.836,
+  "0.3": 0.941,
+  "0.33": 0.972,
+  "0.4": 0.997
+ },
+ "dz_needed_for_power": {
+  "0.5": 0.167,
+  "0.8": 0.238,
+  "0.95": 0.307
+ },
+ "dz_earlier": {
+  "study5_sample_B_controls_same_task": 0.33,
+  "study5_sample_A": 0.25,
+  "study3": 0.44,
+  "study6": 0.55
+ }
+}
