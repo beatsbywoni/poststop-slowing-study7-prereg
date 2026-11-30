@@ -1,0 +1,231 @@
+{
+ "synthetic": false,
+ "group": "CONTROL",
+ "participants": 127,
+ "participants_with_values": 126,
+ "results": {
+  "change_failed_minus_successful": {
+   "n": 121,
+   "mean": 33.7335,
+   "CI": [
+    15.5992,
+    52.5862
+   ],
+   "dz": 0.3241,
+   "share_positive": 0.6612
+  },
+  "dd_failed": {
+   "n": 125,
+   "mean": 60.6533,
+   "CI": [
+    51.9961,
+    69.1642
+   ],
+   "dz": 1.2302,
+   "share_positive": 0.912
+  },
+  "dd_successful": {
+   "n": 125,
+   "mean": 36.5911,
+   "CI": [
+    26.9338,
+    46.4501
+   ],
+   "dz": 0.6509,
+   "share_positive": 0.784
+  },
+  "detrended_dd_failed": {
+   "n": 125,
+   "mean": 60.6679,
+   "CI": [
+    52.2303,
+    69.1334
+   ],
+   "dz": 1.2309,
+   "share_positive": 0.912
+  },
+  "detrended_dd_successful": {
+   "n": 125,
+   "mean": 36.6019,
+   "CI": [
+    26.665,
+    46.2797
+   ],
+   "dz": 0.651,
+   "share_positive": 0.784
+  },
+  "detrended_failed_minus_successful": {
+   "n": 125,
+   "mean": 24.0659,
+   "CI": [
+    11.2893,
+    37.0597
+   ],
+   "dz": 0.3301,
+   "share_positive": 0.624
+  },
+  "detrended_post_failed_minus_successful_no_baseline": {
+   "n": 125,
+   "mean": -4.9023,
+   "CI": [
+    -15.4426,
+    5.616
+   ],
+   "dz": -0.0816,
+   "share_positive": 0.488
+  },
+  "detrended_pre_failed_minus_successful": {
+   "n": 125,
+   "mean": -28.9682,
+   "CI": [
+    -37.6244,
+    -20.5126
+   ],
+   "dz": -0.5885,
+   "share_positive": 0.248
+  },
+  "detrended_residual_after_failed": {
+   "n": 126,
+   "mean": 55.0394,
+   "CI": [
+    48.9613,
+    61.2432
+   ],
+   "dz": 1.5849,
+   "share_positive": 0.9683
+  },
+  "failed_minus_successful": {
+   "n": 125,
+   "mean": 24.0621,
+   "CI": [
+    11.0495,
+    36.9426
+   ],
+   "dz": 0.3301,
+   "share_positive": 0.624
+  },
+  "median_failed_minus_successful": {
+   "n": 125,
+   "mean": 21.1555,
+   "CI": [
+    8.821,
+    33.7384
+   ],
+   "dz": 0.295,
+   "share_positive": 0.632
+  },
+  "post_failed_minus_successful_no_baseline": {
+   "n": 125,
+   "mean": -7.2183,
+   "CI": [
+    -18.3815,
+    3.9179
+   ],
+   "dz": -0.1132,
+   "share_positive": 0.48
+  },
+  "pre_failed_minus_successful": {
+   "n": 125,
+   "mean": -31.2805,
+   "CI": [
+    -39.9285,
+    -22.7044
+   ],
+   "dz": -0.6284,
+   "share_positive": 0.224
+  },
+  "repeat_failed_minus_successful": {
+   "n": 117,
+   "mean": 14.3807,
+   "CI": [
+    -1.3023,
+    29.9432
+   ],
+   "dz": 0.1646,
+   "share_positive": 0.6325
+  },
+  "residual_after_failed": {
+   "n": 126,
+   "mean": 57.1426,
+   "CI": [
+    51.1307,
+    63.4523
+   ],
+   "dz": 1.6174,
+   "share_positive": 0.9762
+  },
+  "scanner_failed_minus_successful": {
+   "n": 121,
+   "mean": 10.5012,
+   "CI": [
+    -6.6348,
+    27.1847
+   ],
+   "dz": 0.1107,
+   "share_positive": 0.6198
+  },
+  "training_failed_minus_successful": {
+   "n": 114,
+   "mean": 35.3713,
+   "CI": [
+    18.0881,
+    53.1254
+   ],
+   "dz": 0.3744,
+   "share_positive": 0.6316
+  },
+  "without_presignal_failed_minus_successful": {
+   "n": 125,
+   "mean": 24.6541,
+   "CI": [
+    11.9466,
+    37.208
+   ],
+   "dz": 0.338,
+   "share_positive": 0.632
+  },
+  "slopes": {
+   "lag1_go": {
+    "estimate": 0.1885,
+    "CI": [
+     0.1573,
+     0.2232
+    ]
+   },
+   "lag1_failed": {
+    "estimate": 0.2032,
+    "CI": [
+     0.1271,
+     0.2888
+    ]
+   },
+   "lag1_failed_minus_go": {
+    "estimate": 0.0147,
+    "CI": [
+     -0.058,
+     0.0974
+    ]
+   }
+  },
+  "by_diagnosis": {
+   "CONTROL": {
+    "n": 125,
+    "mean": 24.0621,
+    "CI": [
+     11.2823,
+     36.5321
+    ]
+   }
+  }
+ },
+ "tests": {
+  "H22_supported": true,
+  "H22_contradicted": false,
+  "H23_supported": true,
+  "H23_contradicted": false,
+  "H24_supported": true,
+  "H25_supported": true,
+  "H25_full_reset": false
+ },
+ "note": "Validation of study7_confirmatory.py: the same code run with --group=CONTROL on the control participants of ds000030, which were analyzed earlier (Study 5, sample B). It reproduces the registered values of Study 5 (failed minus successful 24.0621 ms; RT(n - 1) contrast -31.2805 ms). No file of a participant with another diagnosis was read."
+}
