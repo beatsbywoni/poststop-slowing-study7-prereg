@@ -1,0 +1,33 @@
+{
+ "counts_no_rt": {
+  "participants": 140,
+  "by_diagnosis": {
+   "SCHZ": 50,
+   "BIPOLAR": 49,
+   "ADHD": 41
+  },
+  "runs": {
+   "1": 140
+  },
+  "median": {
+   "runs": 1.0,
+   "trials": 128.0,
+   "go_correct": 94.0,
+   "failed": 16.0,
+   "successful": 16.0,
+   "p_respond": 0.5,
+   "f_k1": 6.0,
+   "s_k1": 5.0,
+   "g_k1": 55.0,
+   "go_pairs": 72.0,
+   "failed_pairs": 10.0
+  },
+  "eligible_double_difference": 127,
+  "eligible_by_diagnosis": {
+   "BIPOLAR": 46,
+   "SCHZ": 45,
+   "ADHD": 36
+  },
+  "eligible_residual": 140
+ }
+}
