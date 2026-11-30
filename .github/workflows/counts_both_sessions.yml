@@ -1,0 +1,35 @@
+name: counts-without-response-times-both-sessions
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  counts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy==2.1.3 pandas==2.2.3
+      - name: Fetch participants.tsv and the events files of the stop-signal task (ds000030)
+        run: |
+          git clone --filter=blob:none --no-checkout https://github.com/OpenNeuroDatasets/ds000030.git data
+          cd data
+          git sparse-checkout init --no-cone
+          git sparse-checkout set '/participants.tsv' '/sub-*/*/*_task-stopsignal*_events.tsv'
+          git checkout
+          echo "DATA_COMMIT=$(git rev-parse HEAD)" >> $GITHUB_ENV
+          git rev-parse HEAD
+          ls sub-*/*/*_task-stopsignal*_events.tsv | sed 's/.*_task-//' | sort | uniq -c
+          cut -f2 participants.tsv | sort | uniq -c
+      - name: Counts that use no response time (participants with a diagnosis other than CONTROL)
+        run: |
+          python3 study7_confirmatory.py data counts_no_rt.json --counts
+          echo "{\"data_commit\": \"$DATA_COMMIT\"}" > data_commit.json
+      - name: Commit the counts
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add counts_no_rt.json data_commit.json
+          git commit -m "Counts without response times, both sessions (computed by the workflow; data commit $DATA_COMMIT)"
+          git push
