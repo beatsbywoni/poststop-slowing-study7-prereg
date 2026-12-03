@@ -1,0 +1,248 @@
+run start 2026-12-03 09:12:37 UTC (event: workflow_dispatch)
+{
+ "synthetic": false,
+ "group": "all diagnoses except CONTROL",
+ "participants": 140,
+ "participants_with_values": 140,
+ "results": {
+  "change_failed_minus_successful": {
+   "n": 134,
+   "mean": 33.5303,
+   "CI": [
+    14.1914,
+    52.9632
+   ],
+   "dz": 0.2901,
+   "share_positive": 0.6119
+  },
+  "dd_failed": {
+   "n": 140,
+   "mean": 64.4711,
+   "CI": [
+    53.73,
+    75.4988
+   ],
+   "dz": 0.9788,
+   "share_positive": 0.8571
+  },
+  "dd_successful": {
+   "n": 140,
+   "mean": 36.3607,
+   "CI": [
+    25.0136,
+    47.8669
+   ],
+   "dz": 0.5282,
+   "share_positive": 0.7214
+  },
+  "detrended_dd_failed": {
+   "n": 140,
+   "mean": 64.5478,
+   "CI": [
+    53.8557,
+    75.3666
+   ],
+   "dz": 0.9805,
+   "share_positive": 0.85
+  },
+  "detrended_dd_successful": {
+   "n": 140,
+   "mean": 36.3807,
+   "CI": [
+    25.2133,
+    47.7433
+   ],
+   "dz": 0.5283,
+   "share_positive": 0.7214
+  },
+  "detrended_failed_minus_successful": {
+   "n": 140,
+   "mean": 28.1671,
+   "CI": [
+    14.271,
+    41.8445
+   ],
+   "dz": 0.3355,
+   "share_positive": 0.6286
+  },
+  "detrended_post_failed_minus_successful_no_baseline": {
+   "n": 140,
+   "mean": -8.043,
+   "CI": [
+    -19.6955,
+    3.1497
+   ],
+   "dz": -0.116,
+   "share_positive": 0.4429
+  },
+  "detrended_pre_failed_minus_successful": {
+   "n": 140,
+   "mean": -36.2101,
+   "CI": [
+    -47.1303,
+    -25.133
+   ],
+   "dz": -0.5346,
+   "share_positive": 0.3
+  },
+  "detrended_residual_after_failed": {
+   "n": 140,
+   "mean": 56.2499,
+   "CI": [
+    48.9777,
+    63.7168
+   ],
+   "dz": 1.2624,
+   "share_positive": 0.8857
+  },
+  "failed_minus_successful": {
+   "n": 140,
+   "mean": 28.1104,
+   "CI": [
+    14.1576,
+    42.3377
+   ],
+   "dz": 0.3345,
+   "share_positive": 0.6286
+  },
+  "median_failed_minus_successful": {
+   "n": 140,
+   "mean": 36.6989,
+   "CI": [
+    24.9023,
+    48.2968
+   ],
+   "dz": 0.5034,
+   "share_positive": 0.6786
+  },
+  "post_failed_minus_successful_no_baseline": {
+   "n": 140,
+   "mean": -12.2981,
+   "CI": [
+    -24.4235,
+    -0.207
+   ],
+   "dz": -0.1639,
+   "share_positive": 0.4286
+  },
+  "pre_failed_minus_successful": {
+   "n": 140,
+   "mean": -40.4085,
+   "CI": [
+    -52.8856,
+    -28.3803
+   ],
+   "dz": -0.5374,
+   "share_positive": 0.2929
+  },
+  "repeat_failed_minus_successful": {
+   "n": 135,
+   "mean": 21.2201,
+   "CI": [
+    1.0103,
+    41.3651
+   ],
+   "dz": 0.1782,
+   "share_positive": 0.6
+  },
+  "residual_after_failed": {
+   "n": 140,
+   "mean": 58.7112,
+   "CI": [
+    51.287,
+    66.3174
+   ],
+   "dz": 1.2844,
+   "share_positive": 0.9071
+  },
+  "scanner_failed_minus_successful": {
+   "n": 127,
+   "mean": 21.7846,
+   "CI": [
+    0.5539,
+    43.1976
+   ],
+   "dz": 0.177,
+   "share_positive": 0.5433
+  },
+  "training_failed_minus_successful": {
+   "n": 130,
+   "mean": 33.6264,
+   "CI": [
+    14.4686,
+    52.7745
+   ],
+   "dz": 0.2963,
+   "share_positive": 0.6077
+  },
+  "without_presignal_failed_minus_successful": {
+   "n": 140,
+   "mean": 28.796,
+   "CI": [
+    14.8007,
+    42.889
+   ],
+   "dz": 0.3397,
+   "share_positive": 0.6286
+  },
+  "slopes": {
+   "lag1_go": {
+    "estimate": 0.215,
+    "CI": [
+     0.1893,
+     0.2398
+    ]
+   },
+   "lag1_failed": {
+    "estimate": 0.2805,
+    "CI": [
+     0.2093,
+     0.3596
+    ]
+   },
+   "lag1_failed_minus_go": {
+    "estimate": 0.0656,
+    "CI": [
+     -0.0102,
+     0.1464
+    ]
+   }
+  },
+  "by_diagnosis": {
+   "ADHD": {
+    "n": 41,
+    "mean": 25.9115,
+    "CI": [
+     0.5289,
+     49.6376
+    ]
+   },
+   "BIPOLAR": {
+    "n": 49,
+    "mean": 32.6267,
+    "CI": [
+     10.1378,
+     55.6162
+    ]
+   },
+   "SCHZ": {
+    "n": 50,
+    "mean": 25.4876,
+    "CI": [
+     -0.0943,
+     49.741
+    ]
+   }
+  }
+ },
+ "tests": {
+  "H22_supported": true,
+  "H22_contradicted": false,
+  "H23_supported": true,
+  "H23_contradicted": false,
+  "H24_supported": true,
+  "H25_supported": true,
+  "H25_full_reset": false
+ }
+}
+run end 2026-12-03 09:12:40 UTC
